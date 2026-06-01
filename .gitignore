@@ -210,3 +210,6 @@ tempCodeRunnerFile.py
 
 # PyPI configuration file
 .pypirc
+
+wandb/
+outputs
